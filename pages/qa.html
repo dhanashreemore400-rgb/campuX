@@ -1,0 +1,29 @@
+<link rel="stylesheet" href="../index.css" />
+
+<h2>Campus Q&amp;A</h2>
+
+<p class="page-description">
+  Ask questions about campus life, academics, or anything else. Help your peers
+  by answering their questions.
+</p>
+
+<div class="form-box">
+  <h3>Ask a Question</h3>
+
+  <div class="form-group">
+    <label>Question Title</label>
+    <input type="text" id="questionTitle" placeholder="Enter your question" />
+  </div>
+
+  <div class="form-group">
+    <label>Details</label>
+    <textarea id="questionBody" placeholder="Add more details..."></textarea>
+  </div>
+
+  <button class="action-button" onclick="postQuestion()">Post Question</button>
+
+  <p id="questionMessage" class="status-message"></p>
+</div>
+
+<h3 class="section-title">Recent Questions</h3>
+<div id="questions-list"></div>

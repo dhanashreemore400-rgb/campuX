@@ -1,0 +1,34 @@
+<h2>Reporter Platform</h2>
+
+<p class="page-description">
+  Report lost items, found items, complaints and suggestions.
+</p>
+
+<div class="form-box">
+  <div class="form-group">
+    <label>Report Type</label>
+    <select id="reportType">
+      <option value="Lost Item">Lost Item</option>
+      <option value="Found Item">Found Item</option>
+      <option value="Complaint">Complaint</option>
+      <option value="Suggestion">Suggestion</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Report Title</label>
+    <input type="text" id="reportTitle" placeholder="Enter report title" />
+  </div>
+
+  <div class="form-group">
+    <label>Description</label>
+    <textarea
+      id="reportDescription"
+      placeholder="Enter report details"
+    ></textarea>
+  </div>
+
+  <button class="action-button" onclick="submitReport()">Submit Report</button>
+
+  <p id="reportMessage" class="status-message"></p>
+</div>

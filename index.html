@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CAMPux | Smart Campus Platform</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="brand">
+          <h1>CAMP<span>ux</span></h1>
+          <p>Smart Campus Platform</p>
+        </div>
+
+        <div class="role-box">
+          <label for="role">Preview User Role</label>
+          <select id="role">
+            <option value="student">Student</option>
+            <option value="teacher">Teacher</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+
+        <nav id="navigation"></nav>
+
+        <div class="sidebar-footer">One Campus. One Platform.</div>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <h2 id="page-title">Dashboard</h2>
+            <p>Welcome to CAMPux</p>
+          </div>
+
+          <div class="profile">
+            <span id="user-role">Student</span>
+          </div>
+        </header>
+
+        <section id="content"></section>
+      </main>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>

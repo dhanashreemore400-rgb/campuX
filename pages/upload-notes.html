@@ -1,0 +1,60 @@
+<h2>Upload Study Materials 📚</h2>
+
+<p class="page-description">Teachers can share notes with students.</p>
+
+<div class="form-box">
+  <div class="form-group">
+    <label>Note Title</label>
+    <input
+      type="text"
+      id="noteTitle"
+      placeholder="Example: Digital Electronics Notes"
+    />
+  </div>
+
+  <div class="form-group">
+    <label>Select Subject</label>
+    <select id="noteSubject">
+      <option>Digital Electronics</option>
+      <option>C Programming</option>
+      <option>Business Environment</option>
+      <option>EVS</option>
+      <option>IKS</option>
+      <option>Mathematics</option>
+      <option>English</option>
+      <option>Other</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Select Semester</label>
+    <select id="noteSemester">
+      <option>Semester 1</option>
+      <option>Semester 2</option>
+      <option>Semester 3</option>
+      <option>Semester 4</option>
+      <option>Semester 5</option>
+      <option>Semester 6</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Material Type</label>
+    <select id="noteType">
+      <option>PDF Notes</option>
+      <option>Syllabus</option>
+      <option>Assignment</option>
+      <option>Previous Year Paper</option>
+      <option>Practical File</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Select PDF File</label>
+    <input type="file" id="noteFile" accept=".pdf,application/pdf" />
+  </div>
+
+  <button class="action-button" onclick="uploadNotes()">Upload Material</button>
+
+  <p id="uploadMessage" class="status-message"></p>
+</div>
